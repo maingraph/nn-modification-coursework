@@ -1,0 +1,511 @@
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp6r0x2777'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4676613520: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676613328: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676614480: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676615824: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676615440: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676616016: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676613712: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676614288: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+INFO: Created TensorFlow Lite XNNPACK delegate for CPU.
+15:44:09 seed {'seed': 42, 'train_sec': 9.8, 'teacher': 0.9861, 'quant8': 0.9861, 'quant4': 0.9814, 'quant3': 0.9773, 'quant2': 0.1124, 'svd32': 0.987, 'svd16': 0.9859, 'svd8': 0.8005, 'int8_tflite': 0.9858, 'prune50_noft': 0.9485, 'prune50_ft': 0.9871, 'prune70_noft': 0.9106, 'prune70_ft': 0.9833, 'prune90_noft': 0.1957, 'prune90_ft': 0.93}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpk0ngqyho'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_8')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4676893392: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676878608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676893968: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676886288: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676890704: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676892432: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676894352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676893776: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:44:29 seed {'seed': 1, 'train_sec': 9.7, 'teacher': 0.9856, 'quant8': 0.9858, 'quant4': 0.9834, 'quant3': 0.9777, 'quant2': 0.0558, 'svd32': 0.9841, 'svd16': 0.983, 'svd8': 0.9246, 'int8_tflite': 0.985, 'prune50_noft': 0.969, 'prune50_ft': 0.9893, 'prune70_noft': 0.808, 'prune70_ft': 0.9843, 'prune90_noft': 0.216, 'prune90_ft': 0.918}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpuimow5fu'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_16')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4676881296: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676883408: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676882832: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676883600: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676892240: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676885712: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4708923728: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4708921232: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:44:48 seed {'seed': 2, 'train_sec': 9.7, 'teacher': 0.9878, 'quant8': 0.9875, 'quant4': 0.9829, 'quant3': 0.9816, 'quant2': 0.1526, 'svd32': 0.987, 'svd16': 0.9859, 'svd8': 0.8899, 'int8_tflite': 0.9877, 'prune50_noft': 0.9782, 'prune50_ft': 0.9883, 'prune70_noft': 0.8991, 'prune70_ft': 0.9845, 'prune90_noft': 0.1153, 'prune90_ft': 0.9078}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp62yqq85n'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_24')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4816079760: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4816088016: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822634320: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822643344: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822640272: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822642960: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822645264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822640080: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:45:07 seed {'seed': 3, 'train_sec': 9.8, 'teacher': 0.9872, 'quant8': 0.987, 'quant4': 0.9836, 'quant3': 0.968, 'quant2': 0.3504, 'svd32': 0.9867, 'svd16': 0.9859, 'svd8': 0.8018, 'int8_tflite': 0.987, 'prune50_noft': 0.9741, 'prune50_ft': 0.9891, 'prune70_noft': 0.8383, 'prune70_ft': 0.9843, 'prune90_noft': 0.2509, 'prune90_ft': 0.9267}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpr0gcpo2j'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_32')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4676881488: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676880720: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676884944: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676883792: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676890896: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4676879760: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822644688: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4822646032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:45:26 seed {'seed': 4, 'train_sec': 9.7, 'teacher': 0.9867, 'quant8': 0.9866, 'quant4': 0.9867, 'quant3': 0.969, 'quant2': 0.225, 'svd32': 0.9863, 'svd16': 0.9861, 'svd8': 0.9235, 'int8_tflite': 0.9867, 'prune50_noft': 0.9638, 'prune50_ft': 0.9901, 'prune70_noft': 0.7993, 'prune70_ft': 0.9862, 'prune90_noft': 0.2276, 'prune90_ft': 0.9106}
+15:45:36 teacher42 0.9861
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpc0srdooe'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_40')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4837298192: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837306448: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837304144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837297616: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837299152: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837306064: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837299920: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837307984: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmphlyty6ml'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_40')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4837298192: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837306448: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837304144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837297616: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837299152: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837306064: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837299920: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4837307984: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:45:37 struct base {'params': 56714, 'mults': 706752, 'fp32': {'file_bytes': 230876, 'gzip_bytes': 211821, 'accuracy': 0.9861, 'lat_p50_us': 25.291985366493464, 'lat_p95_us': 25.374989490956068}, 'int8': {'file_bytes': 64472, 'gzip_bytes': 56896, 'accuracy': 0.9858, 'lat_p50_us': 12.959004379808903, 'lat_p95_us': 13.127061538398264}}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpue3krnav'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_48')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4837297808: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843622224: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843629520: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843619152: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843622032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843629136: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843628752: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843624720: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpi1fsqf0s'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_48')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4837297808: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843622224: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843629520: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843619152: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843622032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843629136: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843628752: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4843624720: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:46:07 struct 0.75 0.9677 0.9872 {'file_bytes': 39144, 'gzip_bytes': 32573, 'accuracy': 0.9871, 'lat_p50_us': 12.625008821487427, 'lat_p95_us': 13.21221643593162} [0.9849, 0.9863, 0.9834]
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpk9vf07bk'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_80')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4839532176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839526224: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839526032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839525264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839531600: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839526608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839528528: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839538320: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp4mapp_eg'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_80')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4839532176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839526224: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839526032: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839525264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839531600: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839526608: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839528528: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4839538320: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:46:33 struct 0.5 0.7991 0.9826 {'file_bytes': 20720, 'gzip_bytes': 16016, 'accuracy': 0.9828, 'lat_p50_us': 9.458977729082108, 'lat_p95_us': 9.584007784724236} [0.9819, 0.982, 0.9798]
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpyyfz8ioj'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_112')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4858758160: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858758736: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858761040: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858759312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858759696: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858759120: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4855066512: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858767376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp6p3b8qws'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_112')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4858758160: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858758736: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858761040: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858759312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858759696: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858759120: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4855066512: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4858767376: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:46:58 struct 0.25 0.5085 0.9729 {'file_bytes': 9280, 'gzip_bytes': 5807, 'accuracy': 0.9733, 'lat_p50_us': 9.209034033119678, 'lat_p95_us': 10.083071538247168} [0.9726, 0.975, 0.9715]
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp2uncwloa'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_144')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4865169872: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865172560: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865178320: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865170256: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865174096: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865167568: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865171408: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865168912: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865172176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpx94d258x'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_144')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4865169872: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865172560: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865178320: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865170256: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865174096: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865167568: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865171408: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865168912: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4865172176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:47:01 svdft {'k': 16, 'params': 19338, 'mults': 669376, 'acc_no_ft': 0.9859, 'acc_ft1': 0.9868, 'fp32': {'file_bytes': 81564, 'gzip_bytes': 73888, 'accuracy': 0.9868, 'lat_p50_us': 23.45896791666746, 'lat_p95_us': 23.62497616559267}, 'int8': {'file_bytes': 27536, 'gzip_bytes': 21239, 'accuracy': 0.9864, 'lat_p50_us': 12.33397051692009, 'lat_p95_us': 13.874960131943226}}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpn7pw425c'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_153')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4858765264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870856080: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855120: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870849168: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870854544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870848592: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855696: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855888: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870854352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpldu07ev6'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_153')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4858765264: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870856080: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855120: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870849168: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870854544: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870848592: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855696: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855888: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870854352: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:47:05 svdft {'k': 8, 'params': 12426, 'mults': 662464, 'acc_no_ft': 0.8005, 'acc_ft1': 0.9841, 'fp32': {'file_bytes': 53876, 'gzip_bytes': 48092, 'accuracy': 0.9841, 'lat_p50_us': 23.124972358345985, 'lat_p95_us': 27.541062445379794}, 'int8': {'file_bytes': 20520, 'gzip_bytes': 14884, 'accuracy': 0.984, 'lat_p50_us': 12.333039194345474, 'lat_p95_us': 15.960136079229413}}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp1w6xka4l'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_162')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4870856272: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870850128: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870859536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870849744: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870853008: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870856848: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870854160: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870857040: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpi2o1l8qi'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_162')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4870856272: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870850128: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870859536: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870849744: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870853008: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870856848: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870854160: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870857040: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4870855312: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:47:08 svdft {'k': 4, 'params': 8970, 'mults': 659008, 'acc_no_ft': 0.5903, 'acc_ft1': 0.9596, 'fp32': {'file_bytes': 40052, 'gzip_bytes': 35254, 'accuracy': 0.9596, 'lat_p50_us': 23.208034690469503, 'lat_p95_us': 24.33295885566622}, 'int8': {'file_bytes': 17016, 'gzip_bytes': 11717, 'accuracy': 0.9595, 'lat_p50_us': 12.375006917864084, 'lat_p95_us': 12.625008821487427}}
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmpzbqoniln'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_171')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4870864144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875716752: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875722896: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875721360: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875722704: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875714832: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875716176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875716368: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875715024: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+Saved artifact at '/var/folders/rj/75xb_3md7w1df1kkbwkqzvyh0000gn/T/tmp4pwd3vva'. The following endpoints are available:
+
+* Endpoint 'serve'
+  args_0 (POSITIONAL_ONLY): TensorSpec(shape=(None, 28, 28, 1), dtype=tf.float32, name='keras_tensor_171')
+Output Type:
+  TensorSpec(shape=(None, 10), dtype=tf.float32, name=None)
+Captures:
+  4870864144: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875716752: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875722896: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875721360: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875722704: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875714832: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875716176: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875716368: TensorSpec(shape=(), dtype=tf.resource, name=None)
+  4875715024: TensorSpec(shape=(), dtype=tf.resource, name=None)
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/convert.py:846: UserWarning: Statistics for quantized inputs were expected, but not specified; continuing anyway.
+  warnings.warn(
+fully_quantize: 0, inference_type: 6, input_inference_type: INT8, output_inference_type: INT8
+/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/.venv/lib/python3.11/site-packages/tensorflow/lite/python/interpreter.py:457: UserWarning:     Warning: tf.lite.Interpreter is deprecated and is scheduled for deletion in
+    TF 2.20. Please use the LiteRT interpreter from the ai_edge_litert package.
+    See the [migration guide](https://ai.google.dev/edge/litert/migration)
+    for details.
+    
+  warnings.warn(_INTERPRETER_DELETION_WARNING)
+15:47:11 svdft {'k': 2, 'params': 7242, 'mults': 657280, 'acc_no_ft': 0.3677, 'acc_ft1': 0.8246, 'fp32': {'file_bytes': 33140, 'gzip_bytes': 28884, 'accuracy': 0.8246, 'lat_p50_us': 23.00000051036477, 'lat_p95_us': 23.1250305660069}, 'int8': {'file_bytes': 15264, 'gzip_bytes': 10169, 'accuracy': 0.8236, 'lat_p50_us': 12.333039194345474, 'lat_p95_us': 12.459000572562218}}
+Traceback (most recent call last):
+  File "/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/scripts/run_extra.py", line 347, in <module>
+    orig = [v.read_value() for v in kvars]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/imjustchilling/ai/projects/kursovaya-nn-modifikaciya/scripts/run_extra.py", line 347, in <listcomp>
+    orig = [v.read_value() for v in kvars]
+            ^^^^^^^^^^^^
+AttributeError: 'Variable' object has no attribute 'read_value'
